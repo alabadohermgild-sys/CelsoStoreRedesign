@@ -1,0 +1,16 @@
+{
+  "name": "Celso Store",
+  "tagline": "Convenience You Can Count On.",
+  "gcashNumber": "0947 296 1349",
+  "gcashName": "Celso A.",
+  "gcashServiceFee": 0.03,
+  "gcashOrderFee": 0.02,
+  "gcashServiceMin": 100,
+  "deliveryZones": [
+    { "label": "Same street (0-500m)", "fee": 15 },
+    { "label": "Nearby (500m-1km)", "fee": 25 },
+    { "label": "1km-2km away", "fee": 40 },
+    { "label": "2km-5km away", "fee": 60 },
+    { "label": "5km+ (far area)", "fee": 100 }
+  ]
+}
