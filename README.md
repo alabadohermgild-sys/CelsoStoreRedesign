@@ -2,7 +2,7 @@
 
 Online ordering for a neighborhood store: shop, pickup or delivery, GCash cash-in and cash-out, order tracking and an admin panel.
 
-## Deploy on Vercel H
+## Deploy on Vercel Herm
 
 **1. Retire the old secrets first.** The previous version shipped the JSONBin key and admin password inside the website, so treat both as public.
 
